@@ -105,7 +105,7 @@ var ga = 0;
 var steptime = 0;
 var Star = function () {
   this.a = Math.random() * Math.PI * 2;
-  this.v = 3 + Math.random() * 5;
+  this.v = 3 + Math.random() * 2;
   this.x = stage.w / 2;
   this.y = stage.h / 2;
   this.r = 0.2;
@@ -113,7 +113,7 @@ var Star = function () {
 var Power = function () {
   this.type = Math.floor(Math.random() * 2) + 1;
   this.a = Math.random() * Math.PI * 2;
-  this.v = 3 + Math.random() * 5;
+  this.v = 3 + Math.random() * 2;
   this.x = stage.w / 2;
   this.y = stage.h / 2;
   this.r = 0.2;
@@ -673,3 +673,4 @@ setInterval(countfps, 1000);
   
 </body>
 </html>
+
